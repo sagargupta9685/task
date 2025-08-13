@@ -1,0 +1,91 @@
+ /* Global Styles */
+ body {
+     font-family: Arial, sans-serif;
+     background-color: #f4f4f9;
+     margin: 0;
+     padding: 0;
+ }
+
+ h1 {
+     text-align: center;
+     color: #333;
+     margin-top: 20px;
+ }
+
+ /* Form Styles */
+ form {
+     display: flex;
+     justify-content: center;
+     margin-top: 20px;
+ }
+
+ input[type="text"] {
+     padding: 10px;
+     font-size: 16px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     width: 250px;
+     margin-right: 10px;
+ }
+
+ button {
+     padding: 10px 20px;
+     background-color: #4CAF50;
+     color: white;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+     font-size: 16px;
+ }
+
+ button:hover {
+     background-color: #45a049;
+ }
+
+ /* Todo List Styles */
+ /* Other existing styles... */
+
+ /* Todo List Styles */
+ ul {
+     list-style: none;
+     padding: 0;
+     max-width: 400px;
+     margin: 30px auto;
+ }
+
+ li {
+     background-color: #fff;
+     margin: 8px 0;
+     padding: 15px;
+     border: 1px solid #ddd;
+     border-radius: 4px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     font-size: 16px;
+ }
+
+ li span {
+     cursor: pointer;
+     color: #f44336;
+     font-weight: bold;
+     font-size: 20px;
+     transition: color 0.3s;
+ }
+
+ li span:hover {
+     color: #d32f2f;
+ }
+
+ li button {
+     background-color: #f44336;
+     padding: 5px 10px;
+     font-size: 14px;
+     border-radius: 4px;
+     color: white;
+     cursor: pointer;
+ }
+
+ li button:hover {
+     background-color: #d32f2f;
+ }
